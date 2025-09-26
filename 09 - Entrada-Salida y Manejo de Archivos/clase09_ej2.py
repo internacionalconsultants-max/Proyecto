@@ -18,5 +18,5 @@ if len(sys.argv) == 2:
     logs_lluvia.close()
 
 else:
-    print("ERROR: Introdujo una cantidad de argumentos distinta de tres (3)")
+    print("ERROR: Introdujo una cantidad de argumentos distinta de (1) - Verificar si es True o False")#Ahi esta bien escrito pa guiarse
     print('Ejemplo: clase09_ej1.py <temperatura> <humedad> <True o False>')
